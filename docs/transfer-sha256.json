@@ -1,0 +1,116 @@
+[
+  {
+    "file": ".dockerignore",
+    "staged_sha256": "39effa8d0b184940a5fd1b63ec8999e02650449ace8096b99454db7fa9175ebf",
+    "published_source_sha256": "cfe74ff5324253ad9771b3bd8cc647ae07719288ddba099596c307370d37121e",
+    "state": "text transfer/notice clarification"
+  },
+  {
+    "file": "arch.dockerfile",
+    "staged_sha256": "1d99f330f0c43e3e8b54e38e42e6df23edeb6be9e50a1524b2ef3bf52141cfb6",
+    "published_source_sha256": "f8257636cc8a4f5442fa799e58b6db17fa3e591e7ea0a621389a4a3b082d51cf",
+    "state": "text transfer/notice clarification"
+  },
+  {
+    "file": "build/health.go",
+    "staged_sha256": "2d8f636961b0e035ad52f8683462e3468c8f11ed2dbded32fd306a6791f26553",
+    "published_source_sha256": "8e7ec75ac63b0e70b33366c66ac87cb0bb4235a558af62ddd3ae6337a663138b",
+    "state": "text transfer/notice clarification"
+  },
+  {
+    "file": "docs/baseline/arch.dockerfile.txt",
+    "staged_sha256": "5e0ef1d84cfc94e34c90857ec4661bf7808abcdccd8d29338308da819f74078f",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "docs/baseline/compose.yml.txt",
+    "staged_sha256": "a588e49bf2ea3405a3ae745e0b40e54a359f3911c9cf1c68e81ecae6070d5d24",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "docs/baseline/org.build.yml.txt",
+    "staged_sha256": "6d21ab86591b963c12bbc5f01c59f99a958acd3c0bd813848c1fa3154102e2a5",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "docs/baseline/org.container.yml.txt",
+    "staged_sha256": "5ff779d9ff6f613d44a34039ecf7ea1cca4504f3873e64f52d95f67ff781e6d5",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "docs/baseline/org.helm.yml.txt",
+    "staged_sha256": "910d990eb3f4e068c4ba59e7bee8ded1f505744bc4a594816a487be6e84f4b6b",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "docs/baseline/org.readme.yml.txt",
+    "staged_sha256": "c672f50ebe38b5c3e5e19b2cbd6f7c2cf0956cdb79ad16fb0e20f544b1739407",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "docs/baseline/org.update.yml.txt",
+    "staged_sha256": "9d14ece846765a1c2dc1377d20f6d6511beda14248f999deb9e7c9e38dc68ed7",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "docs/baseline/org.version.yml.txt",
+    "staged_sha256": "9e1bb8fc4acf02f07f3d51c1cacddf841e940b333991530a4a7ecc049b414f7d",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "docs/baseline/run.yml.txt",
+    "staged_sha256": "dafe4aa6c0e25f7c684a548bfa30a89e2d691f676200eed1d2927b70ee78d7cd",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "docs/baseline/tags.yml.txt",
+    "staged_sha256": "580728880eb0f540768a56601190658fb6c43591f4fdce927e8fa9944b303456",
+    "published_source_sha256": null,
+    "state": "omitted local baseline"
+  },
+  {
+    "file": "LICENSE",
+    "staged_sha256": "bf61f6c9b57ec6f6c6c20d606ad6a103696417b2b7ab172a69802dc6a85e7829",
+    "published_source_sha256": "f07c6d26fddbd0587b3532b5e6731ccf63fcd97496881318c5a221641472b586",
+    "state": "text transfer/notice clarification"
+  },
+  {
+    "file": "licenses/upstream",
+    "staged_sha256": "0e0b56361282fb38d9530deea9ed46a4c73763cdf3fda36e526a3b70d0e68301",
+    "published_source_sha256": "0e0b56361282fb38d9530deea9ed46a4c73763cdf3fda36e526a3b70d0e68301",
+    "state": "unchanged"
+  },
+  {
+    "file": "NOTICE",
+    "staged_sha256": "210557ac2e58ec83f44485dccb8842de883283d0f8c194027082c19c5ed7446d",
+    "published_source_sha256": "3bcfd1386af452baafc123d9febfd1120171146bd372bd0851d3e93cb29b95b3",
+    "state": "text transfer/notice clarification"
+  },
+  {
+    "file": "PROVENANCE.md",
+    "staged_sha256": "de8aa964058188a011dc4c6fa00f4da374661afc112d127594106ef61180112a",
+    "published_source_sha256": "b23de8ec25914b6ed42b85c2707c3ec0a92a69bc1db7e572e0311ba062a8a5fe",
+    "state": "text transfer/notice clarification"
+  },
+  {
+    "file": "README.md",
+    "staged_sha256": "62b3ddff245fb767b552f1bab4cb6bf48be907fc30236cbda9db032de1a4cba8",
+    "published_source_sha256": "0436b45995a525d3ef0493a3880d42ec26a904da3445f16e486efc7bfc304fe1",
+    "state": "text transfer/notice clarification"
+  },
+  {
+    "file": "tests/smoke.sh",
+    "staged_sha256": "5f00d8db2f8dba6ecc684f4eefc15ae7ef7ba0c484b196fc23421264c2c25b7f",
+    "published_source_sha256": "1a23fb8b0af387a842782aed3a8a7416f66962e83fe12a34293e6b3d70e20716",
+    "state": "text transfer/notice clarification"
+  }
+]
