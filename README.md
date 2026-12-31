@@ -12,14 +12,15 @@ Reviewed recipe: [`5299168004951160154b1c567fa255a3f33933ca`](https://github.com
 
 ## Provenance and license
 
-- Official source: <https://github.com/henrygd/beszel>
+- Upstream source repository: <https://github.com/henrygd/beszel>
 - Source revision: `53cedefe2a58fa75c79c97155a6103a0b5e5f172`
-- Source digest: See exact per-platform artifacts below.
+- Pinned upstream artifact digest: See exact per-platform artifacts below.
 - Build foundation: official\-artifact\-derived
 - License and redistribution: Recipe MIT; Beszel MIT\. Keep LICENSE, NOTICE, PROVENANCE\.md and upstream license; bundled component closure remains\.
 - Retain all applicable copyright, license and notice files. Public recipe source does not itself authorize binary redistribution.
+- Source archive reference: [official source archive](https://codeload.github.com/henrygd/beszel/tar.gz/53cedefe2a58fa75c79c97155a6103a0b5e5f172) — `sha256:fc355bf42f47144053e9e14ba86442fcc90b3f1343b4893ed9274b152339ef19` (reference source, not binary build equivalence).
 
-### Exact upstream archive inputs
+### Exact upstream binary release archive inputs
 
 - linux/amd64: [official archive](https://github.com/henrygd/beszel/releases/download/v0.22.0/beszel_linux_amd64.tar.gz) — `sha256:5d385a58e8a15088934addda65d66ba9833fd7d0fb58af9671cd60bc24439a5c`
 - linux/arm64: [official archive](https://github.com/henrygd/beszel/releases/download/v0.22.0/beszel_linux_arm64.tar.gz) — `sha256:89292308ab721fe4f2fcb203bc997b75b7a2a9b602e5bb5a00d99022eb28173b`
@@ -32,13 +33,20 @@ Reviewed recipe: [`5299168004951160154b1c567fa255a3f33933ca`](https://github.com
 
 ## Local build and test
 
-Use a native machine matching the selected platform and check out the exact reviewed recipe commit above. These commands build/test a local candidate; they do not publish it.
+Use a native machine matching the selected platform. Keep this documentation checkout (including any generated Compose file) and create a separate worktree at the exact reviewed recipe commit. These commands build/test a local candidate; they do not publish it.
+
+```sh
+git worktree add --detach ../hhf-image-beszel-reviewed 5299168004951160154b1c567fa255a3f33933ca
+```
 
 **default:**
 
 ```sh
-docker build -f arch.dockerfile -t hhf-local/beszel:candidate .
-sh tests/smoke.sh hhf-local/beszel:candidate
+(
+  cd ../hhf-image-beszel-reviewed
+  docker build -f arch.dockerfile -t hhf-local/beszel:candidate .
+  sh tests/smoke.sh hhf-local/beszel:candidate
+)
 ```
 
 ## Verification evidence
@@ -69,14 +77,15 @@ No reviewed deployment environment variables.
 
 Service with verified private setup workflow and persistent state\.
 
-The generated [Compose example](compose.yml) builds a local candidate; it does not pull a released HHF image.
+Use the generated [Compose example](compose.yml) from this documentation checkout, with the local candidate built in the separate reviewed worktree above.
+The optional build section is for local development builds, not proof of the exact reviewed candidate. No released HHF image is pulled.
 Ports bind to loopback only. Provide required environment values securely in your shell; do not commit them.
 This example reflects the reviewed test settings, not production acceptance.
 
 **Runtime coverage:** Both hosted smoke tests checked health, synthetic superuser authentication and persisted restart in offline runtime\. Host loopback mapping and Compose invocation not independently executed\.
 
 ```sh
-docker compose build
+# Run from this documentation checkout, not the detached worktree.
 docker compose up -d --no-build
 docker compose ps
 ```
